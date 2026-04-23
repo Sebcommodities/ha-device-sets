@@ -1,0 +1,18 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configurer Device Sets",
+        "description": "Entrez les informations de votre API tierce (optionnel pour commencer).",
+        "data": {
+          "api_url": "URL de l'API",
+          "api_key": "Clé API"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "already_configured": "Device Sets est déjà configuré."
+    }
+  }
+}

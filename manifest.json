@@ -1,0 +1,11 @@
+{
+  "domain": "device_sets",
+  "name": "Device Sets",
+  "version": "0.1.0",
+  "documentation": "https://github.com/Sebcommodities/ha-device-sets",
+  "issue_tracker": "https://github.com/Sebcommodities/ha-device-sets/issues",
+  "requirements": [],
+  "codeowners": ["@Sebcommodities"],
+  "iot_class": "cloud_push",
+  "config_flow": true
+}
